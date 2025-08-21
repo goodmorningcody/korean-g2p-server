@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+g2pkk
+pytest
+pytest-asyncio
+httpx
